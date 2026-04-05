@@ -1,6 +1,6 @@
 # Smart Parking Lot System
 
-This project implements the low-level design for a smart parking lot backend. The code now supports automatic spot allocation, ticket-based entry and exit, vehicle-aware pricing, real-time availability tracking, and thread-safe spot reservation.
+The project implements the low-level design for a smart parking lot backend. The code now supports automatic spot allocation, ticket-based entry and exit, vehicle-aware pricing, real-time availability tracking, and thread-safe spot reservation.
 
 ## Core Components
 
